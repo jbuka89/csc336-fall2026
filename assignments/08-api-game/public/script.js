@@ -26,7 +26,7 @@ async function drawCardCall(id) {
     return response.json();
 }
 
-
+//Get a deck object from the server and save it locally
 async function getDeck() {
      let response = await fetch("/getDeck");
      return response.json();
@@ -36,7 +36,6 @@ getDeck().then(data=>{
      deck = data
  })
 
- 
 async function submit(score, name='user') {
     //Send a POST request to the server with the user's score and their name, the entire leaderboard is returned
     let response = await fetch('/submit',{
@@ -246,19 +245,19 @@ function insideOrOutside(card1, card2, card3, option){
 function guessSuit(card, option){
     if(option==1){
         if(card["suit"] != "HEARTS"){
-            //failed()
+            failed()
         }
     } else if(option == 2){
         if(card["suit"] != "DIAMONDS"){
-            //failed()
+            failed()
         }        
     } else if(option == 3){
         if(card["suit"] != "SPADES"){
-            //failed()
+            failed()
         }
     } else if(option == 4){
         if(card["suit"] != "CLUBS"){
-            //failed()
+            failed()
         }
     }
 }
