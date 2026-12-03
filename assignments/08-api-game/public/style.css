@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: azure;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+
+img {
+    width: 140px;
+    margin: 8px
+}
+
+button {
+    margin: 0 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+}
